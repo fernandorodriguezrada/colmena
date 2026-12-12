@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="La Colmena de la Vida — Sistema de Informes PDF" width="100%">
-</p>
-
-<p align="center">
-  <strong>Gestión de beneficiarios y compositor modular de informes PDF institucionales para La Colmena de la Vida.</strong>
+  <img src="docs/assets/banner.png" alt="La Colmena de la Vida — Sistema de Informes PDF" width="100%">
 </p>
 
 <p align="center">
@@ -24,13 +20,17 @@ El sistema reemplaza la edición manual de documentos institucionales por un asi
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="33%" valign="top">
       <img src="docs/assets/screenshot-home.png" alt="Pantalla principal de La Colmena de la Vida">
-      <p align="center"><sub>Panel principal: creación de informes y consulta de historial</sub></p>
+      <p align="center"><sub>Panel principal</sub></p>
     </td>
-    <td width="50%">
+    <td width="33%" valign="top">
       <img src="docs/assets/screenshot-paso1.png" alt="Paso 1: selección y registro de beneficiarios">
-      <p align="center"><sub>Paso 1: búsqueda o registro de beneficiarios por cédula</sub></p>
+      <p align="center"><sub>Paso 1 · Beneficiario</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/assets/screenshot-buscar.png" alt="Búsqueda de informes anteriores">
+      <p align="center"><sub>Historial y búsqueda</sub></p>
     </td>
   </tr>
 </table>
@@ -92,7 +92,7 @@ La conexión a MariaDB lee estas variables (por defecto `db` para entorno DDEV):
 ## Identidad visual
 
 <p align="center">
-  <img src="docs/assets/palette.svg" alt="Paleta de colores de La Colmena de la Vida" width="100%">
+  <img src="docs/assets/palette.png" alt="Paleta de colores de La Colmena de la Vida" width="100%">
 </p>
 
 - **Tipografía UI:** `Segoe UI`, `Tahoma`, `Geneva`, `Verdana`, sans-serif.
